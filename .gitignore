@@ -1,0 +1,64 @@
+# ======================
+# Java
+# ======================
+*.class
+*.log
+
+# ======================
+# Maven
+# ======================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+dependency-reduced-pom.xml
+build/
+
+# ======================
+# Eclipse
+# ======================
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+
+# ======================
+# IntelliJ / VS Code (safe to keep)
+# ======================
+.idea/
+.vscode/
+*.iml
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs & Reports
+# ======================
+logs/
+test-output/
+reports/
+
+# ======================
+# Environment / Secrets
+# ======================
+config.properties
+.env
+
+# ======================
+# Cucumber / TestNG
+# ======================
+cucumber-reports/
+surefire-reports/
+
+# ======================
+# Temporary files
+# ======================
+*.tmp
+*.bak
+*.swp
